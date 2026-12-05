@@ -5,7 +5,7 @@
 | **Студент** | Калашникова Алиса Александровна |
 | **Группа** | РИС-23-2 |
 | **Вариант** | Свой. Информационная система оценки эффективности проектировщиков инжиниринговой компании |
-| **Постановка задачи** | <ссылка на «Возможные варианты.docx»> |
+| **Постановка задачи** | https://github.com/KalashnikovaAlisa/employee-performance-evaluation-system/blob/main/README.md |
 | **Репозиторий** | https://github.com/KalashnikovaAlisa/employee-performance-evaluation-system/ |
 | **Дата сдачи** | 05.12.2026 |
 
