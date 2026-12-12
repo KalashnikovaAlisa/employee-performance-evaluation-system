@@ -149,33 +149,33 @@
 | EvaluationMethod | Хранит версии методики оценки и весовые коэффициенты показателей. |
 | Evaluation | Содержит результаты расчёта эффективности сотрудников за определённый период. |
 
-| Сущность | Атрибут | Тип данных | Ключ |
-|---|---|---|---|
-| DEPARTMENT | department_id | INT | PK |
-| DEPARTMENT | name | STRING | UK |
-| EMPLOYEE | employee_id | INT | PK |
-| EMPLOYEE | full_name | STRING | - |
-| EMPLOYEE | department_id | INT | FK -> DEPARTMENT.department_id |
-| WORK_TYPE | work_type_id | INT | PK |
-| WORK_TYPE | name | STRING | UK |
-| WORKLOG | worklog_id | INT | PK |
-| WORKLOG | employee_id | INT | FK -> EMPLOYEE.employee_id |
-| WORKLOG | work_type_id | INT | FK -> WORK_TYPE.work_type_id |
-| WORKLOG | actual_hours | DECIMAL | - |
-| WORKLOG | period_date | DATE | - |
-| NORM | norm_id | INT | PK |
-| NORM | work_type_id | INT | FK -> WORK_TYPE.work_type_id |
-| NORM | norm_hours | DECIMAL | - |
-| NORM | norm_version | STRING | - |
-| EVALUATION | evaluation_id | INT | PK |
-| EVALUATION | employee_id | INT | FK -> EMPLOYEE.employee_id |
-| EVALUATION | work_type_id | INT | FK -> WORK_TYPE.work_type_id |
-| EVALUATION | actual_hours | DECIMAL | - |
-| EVALUATION | norm_hours | DECIMAL | - |
-| EVALUATION | efficiency_percent | DECIMAL | - |
-| EVALUATION | deviation_percent | DECIMAL | - |
-| EVALUATION | status | STRING | - |
-| EVALUATION | calculated_at | DATETIME | - |
+| Сущность   | Атрибут            | Тип данных | Ключ                            |
+|------------|--------------------|------------|---------------------------------|
+| DEPARTMENT | department_id      | INT        | PK                              |
+|            | name               | STRING     | UK                              |
+| EMPLOYEE   | employee_id        | INT        | PK                              |
+|            | full_name          | STRING     | -                               |
+|            | department_id      | INT        | FK -> DEPARTMENT.department_id  |
+| WORK_TYPE  | work_type_id       | INT        | PK                              |
+|            | name               | STRING     | UK                              |
+| WORKLOG    | worklog_id         | INT        | PK                              |
+|            | employee_id        | INT        | FK -> EMPLOYEE.employee_id      |
+|            | work_type_id       | INT        | FK -> WORK_TYPE.work_type_id    |
+|            | actual_hours       | DECIMAL    | -                               |
+|            | period_date        | DATE       | -                               |
+| NORM       | norm_id            | INT        | PK                              |
+|            | work_type_id       | INT        | FK -> WORK_TYPE.work_type_id    |
+|            | norm_hours         | DECIMAL    | -                               |
+|            | norm_version       | STRING     | -                               |
+| EVALUATION | evaluation_id      | INT        | PK                              |
+|            | employee_id        | INT        | FK -> EMPLOYEE.employee_id      |
+|            | work_type_id       | INT        | FK -> WORK_TYPE.work_type_id    |
+|            | actual_hours       | DECIMAL    | -                               |
+|            | norm_hours         | DECIMAL    | -                               |
+|            | efficiency_percent | DECIMAL    | -                               |
+|            | deviation_percent  | DECIMAL    | -                               |
+|            | status             | STRING     | -                               |
+|            | calculated_at      | DATETIME   | -                               |
 
 ### Связи между сущностями
 
